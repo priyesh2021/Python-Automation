@@ -1,0 +1,59 @@
+Type,Key,Count
+LEVEL,INFO,4189
+LEVEL,CRITICAL,139
+MESSAGE,fulfillment,4189
+MESSAGE,mobile_coresystem,82
+MESSAGE,fusion,57
+ERROR_NAME,merchant_onboarding_step2,4
+ERROR_NAME,Methods with the same name as their class will not be constructors in a future version of PHP; Layout has a deprecated constructor,5
+ERROR_NAME,order_registration_chunk_validation,1063
+ERROR_NAME,order_registration_validation,1100
+ERROR_NAME,order_registration_chunk_creation,854
+ERROR_NAME,order_registration_creation,880
+ERROR_NAME,order_registration_chunk_validation_fail,205
+ERROR_NAME,E_ERROR,57
+ERROR_NAME,"Uncaught Error: Cannot use string offset as an array in /home/shopclue/smartship/application/widgets/user/models/user_model.php:618
+Stack trace:
+#0 /home/shopclue/smartship/application/widgets/user/controllers/user.php(620): User_model->getAppDetail()
+#1 /home/shopclue/smartship/system/core/CodeIgniter.php(359): User->getAppDetail()
+#2 /home/shopclue/smartship/index.php(187): require_once('/home/shopclue/...')
+#3 {main}
+  thrown",30
+ERROR_NAME,Maximum execution time of 300 seconds exceeded,3
+ERROR_NAME,"Uncaught Error: Call to undefined function prin_r() in /home/shopclue/smartship/application/widgets/user/models/user_model.php:617
+Stack trace:
+#0 /home/shopclue/smartship/application/widgets/user/controllers/user.php(620): User_model->getAppDetail()
+#1 /home/shopclue/smartship/system/core/CodeIgniter.php(359): User->getAppDetail()
+#2 /home/shopclue/smartship/index.php(187): require_once('/home/shopclue/...')
+#3 {main}
+  thrown",2
+ERROR_NAME,"syntax error, unexpected '$curlMerchantDetailUrl' (T_VARIABLE)",11
+ERROR_NAME,"Uncaught Error: Cannot use string offset as an array in /home/shopclue/smartship/application/widgets/user/models/user_model.php:619
+Stack trace:
+#0 /home/shopclue/smartship/application/widgets/user/controllers/user.php(620): User_model->getAppDetail()
+#1 /home/shopclue/smartship/system/core/CodeIgniter.php(359): User->getAppDetail()
+#2 /home/shopclue/smartship/index.php(187): require_once('/home/shopclue/...')
+#3 {main}
+  thrown",1
+ERROR_NAME,"Uncaught Error: Call to undefined function prin_r() in /home/shopclue/smartship/application/widgets/user/models/user_model.php:618
+Stack trace:
+#0 /home/shopclue/smartship/application/widgets/user/controllers/user.php(620): User_model->getAppDetail()
+#1 /home/shopclue/smartship/system/core/CodeIgniter.php(359): User->getAppDetail()
+#2 /home/shopclue/smartship/index.php(187): require_once('/home/shopclue/...')
+#3 {main}
+  thrown",1
+ERROR_NAME,"Uncaught Error: Cannot use string offset as an array in /home/shopclue/smartship/application/widgets/user/models/user_model.php:621
+Stack trace:
+#0 /home/shopclue/smartship/application/widgets/user/controllers/user.php(620): User_model->getAppDetail()
+#1 /home/shopclue/smartship/system/core/CodeIgniter.php(359): User->getAppDetail()
+#2 /home/shopclue/smartship/index.php(187): require_once('/home/shopclue/...')
+#3 {main}
+  thrown",5
+ERROR_NAME,The page you requested was not found.,23
+ERROR_NAME,order_registration_chunk_invalid_response,27
+ERROR_NAME,order_registration_chunk_creation_invalid_response,26
+ERROR_NAME,merchant_onboarding_step1,12
+ERROR_NAME,create_manifest_csv_validated,6
+ERROR_NAME,Unable to locate the model you have specified: walmartapi_model,1
+ERROR_NAME,external_source_channel_integration,11
+ERROR_NAME,merchant_signup,1
